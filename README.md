@@ -1,19 +1,63 @@
-# React + Vite
+# Nilesh Boddhul | Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio built with a paper-collage theme: crumpled grid-paper background, torn-page dividers, polaroid project cards and a thermal-printer resume.
 
-Currently, two official plugins are available:
+**Live:** https://portfolio-nil-556.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## About
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+I'm a third-year B.Tech Chemical Engineering student at NIT Warangal, focused on frontend and full-stack web development. I also have a research background in numerical methods: a coupled-ODE reaction model written in C++ during an internship at IIT Indore.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Hero section** with a rotating model of myself, built from a sequence of 10 frames
+- **Thermal-printer resume** that prints out on screen, with print and download options
+- **Torn-page section** highlighting my research internship at IIT Indore
+- **Polaroid project cards** for four projects, with details shown on hover
+- **Skills and contact section** with links to email, GitHub and LinkedIn
+
+## Tech Stack
+
+- React
+- Vite
+- Tailwind CSS (v4)
+- Deployed on Vercel
+
+## Projects Featured
+
+| Project | Stack | Live |
+|---------|-------|------|
+| Wikipedia Rabbit Hole | JavaScript, MediaWiki API, CSS | https://wikipedia-rabbit-hole.vercel.app/ |
+| Camera Canvas | HTML5 Canvas, JavaScript, CSS | https://camera-canvas-psi.vercel.app/ |
+| Pathfinding Visualizer | C++, SFML | GitHub only |
+| Jupiter Clock | JavaScript, CSS | https://not-so-ordinary-clock.vercel.app/ |
+
+
+## Project Structure
+
+```
+.
+├── public/        # static files (resume PDF, images)
+├── src/
+│   ├── assets/    # fonts, images, hero frames
+│   ├── components/
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+└── package.json
+```
+
+
+## Roadmap
+
+- Improve mobile layout and test across screen sizes
+- Compress hero frames and images
+- Add case studies for each project
+
+## Contact
+
+- Email: nileshboddhul1114@gmail.com
+- GitHub: https://github.com/Nileshh-01
+- LinkedIn: https://linkedin.com/in/nilesh-boddhul-3b43323a3

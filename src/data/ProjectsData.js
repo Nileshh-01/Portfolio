@@ -2,9 +2,22 @@ import wikiImg from "../assets/Wikipedia-rabbit-hole.png";
 import cameraImg from "../assets/Camera-canvas.png";
 import pathfindingImg from "../assets/Pathfinding.png";
 import jupiterImg from "../assets/Jupiter-clock.png";
-
+import skillsphereImg from "../assets/Skillsphere.png"
 
 export const ProjectsData = [
+  {
+    id: "skillsphere",
+    title: "SkillSphere",
+    stack: ["React", "PostgreSQL", "Express.js", "Tailwind CSS"],
+    image: skillsphereImg,
+    bullets: [
+      "Built and deployed a full-stack app turning learning progress into an interactive solar system with zoom-in, multiple universes, and dormant-state detection.",
+      "Designed the PostgreSQL schema and Express REST API, secured with bcrypt and JWT auth.",
+      "Added a server side LLM "
+    ],
+    liveUrl: "https://skillsphere-ochre.vercel.app",
+    githubUrl: "https://github.com/Nileshh-01/SkillSphere"
+  },
   {
     id: "wikipedia-rabbit-hole",
     title: "Wikipedia Rabbit Hole",
@@ -41,16 +54,4 @@ export const ProjectsData = [
     liveUrl: null,
     githubUrl: "https://github.com/Nileshh-01/Pathfinding-visualizer"
   },
-  {
-    id: "jupiter-clock",
-    title: "Jupiter Clock",
-    stack: ["JavaScript", "CSS"],
-    image: jupiterImg,
-    bullets: [
-      "Designed a custom orbital timekeeping interface driven by real-time JavaScript date/angle calculations.",
-      "Styled layered CSS geometries and smooth transitions without external animation libraries."
-    ],
-    liveUrl: "https://not-so-ordinary-clock.vercel.app/",
-    githubUrl: "https://github.com/Nileshh-01/Not-So-Ordinary-Clock"
-  }
 ];

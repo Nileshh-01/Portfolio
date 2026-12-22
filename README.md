@@ -2,6 +2,9 @@
 
 Personal portfolio built with a paper-collage theme: crumpled grid-paper background, torn-page dividers, polaroid project cards and a thermal-printer resume.
 
+<img width="2936" height="1592" alt="image" src="https://github.com/user-attachments/assets/5ab6f5f6-3d53-4b2f-aa6a-902d30ee10f0" />
+<img width="1470" height="795" alt="image" src="https://github.com/user-attachments/assets/ab3b0fa9-947e-4030-9670-3035ce863934" />
+
 **Live:** https://portfolio-nil-556.vercel.app
 
 
